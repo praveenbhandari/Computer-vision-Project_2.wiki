@@ -142,18 +142,18 @@ def knee_angle(hip, knee, ankle):
 #### Interface 1: Main Camera View
 - Live video feed with detected skeleton overlay.
 - “Start Exercise” button.
-- Option toggles for Audio Feedback and Workout Type (Squat, Lunge, Stretch).
-<img width="1024" height="1536" alt="ChatGPT Image Oct 14, 2025 at 05_01_48 PM" src="https://github.com/user-attachments/assets/51a039ca-60f4-4132-8d5c-b034589eddf0" />
+- Option toggles for Audio Feedback and Workout Type (Squat, Lunge, Stretch).<br/>
+![WhatsApp Image 2025-12-01 at 10 07 59 PM](https://github.com/user-attachments/assets/d55dd6d9-729a-4560-ab47-cf0a80885ed7)
 
 #### Interface 2: Feedback View
 - Real-time colored joint lines (green = correct, red = incorrect).
-- Pop-up hints (“Straighten your spine”).
-![unnamed-2](https://github.com/user-attachments/assets/19f47eb6-7e2e-4def-b0b7-50bb53f63e1b)
+- Pop-up hints (“Straighten your spine”).<br/>
+![WhatsApp Image 2025-12-01 at 10 07 59 PM (1)](https://github.com/user-attachments/assets/acad8c1b-ff07-4378-9f43-b590d81cea80)
 
 #### Interface 3: Summary Screen
 • Exercise statistics (Reps, Accuracy %, Average Form Score).
-• “Save Session” and “Try Again” buttons.
-![unnamed](https://github.com/user-attachments/assets/90a03125-edd9-4875-bd9b-dc99c7b2102b)
+• “Save Session” and “Try Again” buttons.<br/>
+![WhatsApp Image 2025-12-01 at 10 08 00 PM](https://github.com/user-attachments/assets/930c9c6f-01ba-4048-ba5e-13d55af81e5e)
 
 #### Model training code
 Github - https://github.com/karth8vader/CS663_Project2_training
